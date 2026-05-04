@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScaleUP Digital | GO Digital</title>
+    <style>
+        /* OFFLINE DESIGN - NO INTERNET NEEDED */
+        * { margin: 0; padding: 0; box-box: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffffff; color: #333; line-height: 1.6; }
+        
+        /* Navigation */
+        nav { background: #ffffff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 24px; font-weight: bold; color: #1a1a1a; }
+        .logo span { color: #2D5A27; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #666; font-weight: 600; font-size: 14px; }
+
+        /* Hero Section */
+        .hero { padding: 80px 5%; text-align: center; background: #fcfcfc; border-bottom: 1px solid #f0f0f0; }
+        .hero h1 { font-size: 48px; margin-bottom: 10px; color: #1a1a1a; }
+        .hero h1 span { color: #2D5A27; }
+        .hero p { font-size: 18px; color: #777; margin-bottom: 30px; font-style: italic; }
+        
+        /* WhatsApp Button */
+        .btn-wa { background-color: #2D5A27; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: bold; display: inline-block; font-size: 18px; box-shadow: 0 4px 10px rgba(45, 90, 39, 0.2); }
+
+        /* Offers Section */
+        .offers { padding: 60px 5%; text-align: center; }
+        .offers h2 { font-size: 28px; margin-bottom: 40px; }
+        .pricing-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        
+        .card { background: white; border: 1px solid #eee; padding: 30px; border-radius: 15px; width: 280px; transition: 0.3s; }
+        .card:hover { border-color: #2D5A27; transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .card.featured { border: 2px solid #2D5A27; transform: scale(1.05); }
+        .card h3 { margin-bottom: 10px; font-size: 20px; }
+        .price { font-size: 32px; font-weight: bold; color: #2D5A27; margin-bottom: 20px; }
+        .features { list-style: none; text-align: left; margin-bottom: 25px; color: #666; font-size: 14px; }
+        .features li { margin-bottom: 10px; }
+        .features li::before { content: "✓ "; color: #2D5A27; font-weight: bold; }
+
+        footer { padding: 40px; text-align: center; color: #aaa; font-size: 13px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ScaleUP <span>Digital</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#offers">Offers</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>GO <span>Digital</span></h1>
+        <p>"We Build. You Grow."</p>
+        <a href="https://wa.me/919266615026" class="btn-wa">WhatsApp: 9266615026</a>
+    </section>
+
+    <section class="offers" id="offers">
+        <h2>Our Services</h2>
+        <div class="pricing-grid">
+            <div class="card">
+                <h3>1 Page Site</h3>
+                <div class="price">₹200</div>
+                <ul class="features">
+                    <li>Basic Shop Details</li>
+                    <li>WhatsApp Button</li>
+                    <li>Mobile Friendly</li>
+                </ul>
+            </div>
+
+            <div class="card featured">
+                <h3>2-4 Page Site</h3>
+                <div class="price">₹500</div>
+                <ul class="features">
+                    <li>Detailed Services</li>
+                    <li>Photo Gallery</li>
+                    <li>Google Maps Embed</li>
+                    <li>Mobile Optimized</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>5+ Page Site</h3>
+                <div class="price">₹800</div>
+                <ul class="features">
+                    <li>Premium Features</li>
+                    <li>Advanced UI/UX</li>
+                    <li>Priority Setup</li>
+                    <li>Custom Sections</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 ScaleUP Digital | Ghaziabad, UP
+    </footer>
+
+</body>
+</html>
